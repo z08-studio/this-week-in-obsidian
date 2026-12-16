@@ -25,7 +25,7 @@ The filename date should match the actual publication date. Only regular files i
 ## Assets
 
 - `assets/avatar.png`: the current purple faceted TWO logo used by the publication, preserved at its native resolution.
-- `assets/banner.png`: the selected humanist serif README banner with the purple crystal and note illustration.
+- The [README masthead](../assets/banner.png) shows a purple crystal beside the title and Tuesday schedule in white on black. The [editable SVG](../assets/banner.svg) uses Helvetica Neue Bold.
 
 ## Checks
 
